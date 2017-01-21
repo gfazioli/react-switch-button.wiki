@@ -1,0 +1,1 @@
+You can find the [ES6 version here](https://github.com/gfazioli/react-switch-button/tree/es6-version)
